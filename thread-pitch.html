@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thread Pitch Charts - Press Bolt Middle East</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Container -->
+    <div class="header-container">
+        <!-- Top Contact Bar -->
+        <div class="top-contact-bar">
+            <div class="container">
+                <div class="contact-info">
+                    <span><i class="fas fa-envelope"></i> info@pressboltme.ae</span>
+                    <span><i class="fas fa-phone"></i> +971 2 550 3000</span>
+                    <span><i class="fas fa-phone"></i> +971 2 550 2404</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Header -->
+        <header class="main-header">
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo">
+                        <img src="logo.svg" alt="SRK Fasteners Industry Logo" class="logo-image">
+                    </div>
+                    
+                    <nav class="main-navigation">
+                        <ul class="nav-list">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About us</a></li>
+                            <li class="dropdown">
+                                <a href="products.html">Products <i class="fas fa-chevron-down"></i></a>
+                                <ul class="dropdown-menu">
+                                    <li class="dropdown-submenu">
+                                        <a href="fasteners.html">Fasteners <i class="fas fa-chevron-right"></i></a>
+                                        <ul class="submenu">
+                                            <li><a href="#" data-product="Studbolts">Studbolts</a></li>
+                                            <li><a href="#" data-product="Hex Bolts">Hex Bolts</a></li>
+                                            <li><a href="#" data-product="Engineering Stud">Engineering Stud</a></li>
+                                            <li><a href="#" data-product="Collar Bolts">Collar Bolts</a></li>
+                                            <li><a href="#" data-product="Eye Bolts">Eye Bolts</a></li>
+                                            <li><a href="#" data-product="Socket Cap Screw">Socket Cap Screw</a></li>
+                                            <li><a href="#" data-product="U Bolts / U Clamps">U Bolts / U Clamps</a></li>
+                                            <li><a href="#" data-product="Anchor / J / L Bolts">Anchor / J / L Bolts</a></li>
+                                            <li><a href="#" data-product="Hex Nuts">Hex Nuts</a></li>
+                                            <li><a href="#" data-product="Hex Plugs">Hex Plugs</a></li>
+                                            <li><a href="#" data-product="CNC Machined Bolts">CNC Machined Bolts</a></li>
+                                        </ul>
+                                    </li>
+                                    <li class="dropdown-submenu">
+                                        <a href="gaskets.html">Sealing Gaskets <i class="fas fa-chevron-right"></i></a>
+                                        <ul class="submenu">
+                                            <li><a href="#" data-product="Spiral Wound Gasket">Spiral Wound Gasket</a></li>
+                                            <li><a href="#" data-product="Ring Joint Gasket">Ring Joint Gasket</a></li>
+                                            <li><a href="#" data-product="Double Jacketed Gasket">Double Jacketed Gasket</a></li>
+                                            <li><a href="#" data-product="Insulation Kit">Insulation Kit</a></li>
+                                            <li class="dropdown-submenu">
+                                                <a href="#">Soft Iron Gasket <i class="fas fa-chevron-right"></i></a>
+                                                <ul class="submenu">
+                                                    <li><a href="#" data-product="Compressed Non-Asbestos Gaskets">Compressed Non-Asbestos Gaskets</a></li>
+                                                </ul>
+                                            </li>
+                                            <li><a href="#" data-product="Modified PTFE">Modified PTFE</a></li>
+                                            <li class="dropdown-submenu">
+                                                <a href="#">Graphite <i class="fas fa-chevron-right"></i></a>
+                                                <ul class="submenu">
+                                                    <li><a href="#" data-product="Tanged Graphite">Tanged Graphite</a></li>
+                                                </ul>
+                                            </li>
+                                            <li><a href="#" data-product="Pure Graphite">Pure Graphite</a></li>
+                                            <li class="dropdown-submenu">
+                                                <a href="#">Rubber <i class="fas fa-chevron-right"></i></a>
+                                                <ul class="submenu">
+                                                    <li><a href="#" data-product="EPDM">EPDM</a></li>
+                                                </ul>
+                                            </li>
+                                            <li><a href="#" data-product="Neoprene">Neoprene</a></li>
+                                            <li><a href="#" data-product="Wire Reinforced Neoprene">Wire Reinforced Neoprene</a></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li><a href="quality.html">Quality</a></li>
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle">Technical Information <i class="fas fa-chevron-down"></i></a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="material-grades.html">Material Grades</a></li>
+                                    <li><a href="coating.html">Coating</a></li>
+                                    <li><a href="precision-cnc.html">Precision CNC</a></li>
+                                    <li><a href="thread-pitch.html">Thread Pitch Charts</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="work-with-us.html">Work with us</a></li>
+                            <li><a href="contact.html">Contact us</a></li>
+                        </ul>
+                    </nav>
+                    
+                    <button class="quick-quote-btn" onclick="openQuoteModal()">Quick quote</button>
+                    
+                    <div class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </div>
+        </header>
+    </div>
+
+    <!-- Thread Pitch Charts Hero Section -->
+    <section class="thread-pitch-hero-banner">
+        <img src="https://www.pressboltme.ae/uploads/Thread-Pitch2.jpg" alt="Thread Pitch Banner" />
+        <div class="thread-pitch-hero-overlay">
+            <h1>Thread Pitch</h1>
+        </div>
+    </section>
+
+    <!-- Thread Pitch Charts Content Section -->
+    <section class="thread-pitch-section">
+        <div class="thread-pitch-container">
+            <!-- Introduction Text -->
+            <div class="thread-pitch-intro">
+                <h4>Pressbolt Middle East – presents its Product Standard Thread Pitch Chart, with the flexibility to offer fine thread pitch options based on customer requirements.</h4>
+            </div>
+
+            <!-- Thread Pitch Table -->
+            <div class="thread-pitch-table-wrapper">
+                <table class="thread-pitch-table">
+                    <thead>
+                        <!-- First Header Row -->
+                        <tr class="table-header-row-1">
+                            <th>Coarse Thread Series - UNC</th>
+                            <th>Fine Thread Series - UNF</th>
+                            <th>8-Thread Series - 8UN</th>
+                            <th>Metric Pitch</th>
+                        </tr>
+                        <!-- Second Header Row -->
+                        <tr class="table-header-row-2">
+                            <th>Nominal Size and Threads Per In.</th>
+                            <th>Nominal Size and Threads Per In.</th>
+                            <th>Nominal Size and Threads Per In.</th>
+                            <th>Metric Coarse Threads</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1⁄4 - 20</td>
+                            <td>1⁄4 - 28</td>
+                            <td>--</td>
+                            <td>M5 - 0.8</td>
+                        </tr>
+                        <tr>
+                            <td>5⁄16 - 18</td>
+                            <td>5⁄16 - 14</td>
+                            <td>--</td>
+                            <td>M6 - 1</td>
+                        </tr>
+                        <tr>
+                            <td>3⁄8 - 16</td>
+                            <td>3⁄8 - 24</td>
+                            <td>--</td>
+                            <td>M7 - 1</td>
+                        </tr>
+                        <tr>
+                            <td>7⁄16 - 14</td>
+                            <td>7⁄16 - 20</td>
+                            <td>--</td>
+                            <td>M8 - 1.25</td>
+                        </tr>
+                        <tr>
+                            <td>1⁄2 - 13</td>
+                            <td>1⁄2 - 20</td>
+                            <td>--</td>
+                            <td>M9 - 1.25</td>
+                        </tr>
+                        <tr>
+                            <td>9⁄16 - 12</td>
+                            <td>9⁄16 - 18</td>
+                            <td>--</td>
+                            <td>M10 - 1.5</td>
+                        </tr>
+                        <tr>
+                            <td>5⁄8 - 11</td>
+                            <td>5⁄8 - 18</td>
+                            <td>--</td>
+                            <td>M11 - 1.5</td>
+                        </tr>
+                        <tr>
+                            <td>3⁄4 - 10</td>
+                            <td>3⁄4 - 16</td>
+                            <td>--</td>
+                            <td>M12 - 1.75</td>
+                        </tr>
+                        <tr>
+                            <td>7⁄8 - 9</td>
+                            <td>7⁄8 - 14</td>
+                            <td>--</td>
+                            <td>M14 - 2</td>
+                        </tr>
+                        <tr>
+                            <td>1 - 8</td>
+                            <td>1 - 12</td>
+                            <td>1 - 8</td>
+                            <td>M16 - 2</td>
+                        </tr>
+                        <tr>
+                            <td>11⁄8 - 7</td>
+                            <td>11⁄8 - 12</td>
+                            <td>1 1⁄8 - 8</td>
+                            <td>M18 - 2.5</td>
+                        </tr>
+                        <tr>
+                            <td>11⁄4 - 7</td>
+                            <td>11⁄4 - 12</td>
+                            <td>11⁄4 - 8</td>
+                            <td>M20 - 2.5</td>
+                        </tr>
+                        <tr>
+                            <td>13⁄8 - 6</td>
+                            <td>13⁄8 - 12</td>
+                            <td>13⁄8 - 8</td>
+                            <td>M22 - 2.5</td>
+                        </tr>
+                        <tr>
+                            <td>11⁄2 - 6</td>
+                            <td>11⁄2 - 12</td>
+                            <td>11⁄2 - 8</td>
+                            <td>M24 - 3</td>
+                        </tr>
+                        <tr>
+                            <td>--</td>
+                            <td>--</td>
+                            <td>15⁄8 - 8</td>
+                            <td>M27 - 3</td>
+                        </tr>
+                        <tr>
+                            <td>13⁄4 - 5</td>
+                            <td>--</td>
+                            <td>13⁄4 - 8</td>
+                            <td>M30 - 3.5</td>
+                        </tr>
+                        <tr>
+                            <td>--</td>
+                            <td>--</td>
+                            <td>17⁄8 - 8</td>
+                            <td>M33 - 3.5</td>
+                        </tr>
+                        <tr>
+                            <td>2 - 41⁄2</td>
+                            <td>--</td>
+                            <td>2 - 8</td>
+                            <td>M36 - 4</td>
+                        </tr>
+                        <tr>
+                            <td>21⁄4 - 41⁄2</td>
+                            <td>--</td>
+                            <td>21⁄4 - 8</td>
+                            <td>M39 - 4</td>
+                        </tr>
+                        <tr>
+                            <td>21⁄2 - 4</td>
+                            <td>--</td>
+                            <td>21⁄2 - 8</td>
+                            <td>M42 - 4.5</td>
+                        </tr>
+                        <tr>
+                            <td>23⁄4 - 4</td>
+                            <td>--</td>
+                            <td>23⁄4 - 8</td>
+                            <td>M45 - 4.5</td>
+                        </tr>
+                        <tr>
+                            <td>3 - 4</td>
+                            <td>--</td>
+                            <td>3 - 8</td>
+                            <td>M48 - 5</td>
+                        </tr>
+                        <tr>
+                            <td>31⁄4 - 4</td>
+                            <td>--</td>
+                            <td>31⁄4 - 8</td>
+                            <td>M52 - 5</td>
+                        </tr>
+                        <tr>
+                            <td>31⁄2 - 4</td>
+                            <td>--</td>
+                            <td>31⁄2 - 8</td>
+                            <td>M56 - 5.5</td>
+                        </tr>
+                        <tr>
+                            <td>33⁄4 - 4</td>
+                            <td>--</td>
+                            <td>33⁄4 - 8</td>
+                            <td>M60 - 5.5</td>
+                        </tr>
+                        <tr>
+                            <td>4 - 4</td>
+                            <td>--</td>
+                            <td>4 - 8</td>
+                            <td>M64 - 6</td>
+                        </tr>
+                        <tr>
+                            <td>--</td>
+                            <td>--</td>
+                            <td>--</td>
+                            <td>M68 - 6</td>
+                        </tr>
+                        <tr>
+                            <td>--</td>
+                            <td>--</td>
+                            <td>--</td>
+                            <td>M72 - 6</td>
+                        </tr>
+                        <tr>
+                            <td>--</td>
+                            <td>--</td>
+                            <td>--</td>
+                            <td>M80 - 6</td>
+                        </tr>
+                        <tr>
+                            <td>--</td>
+                            <td>--</td>
+                            <td>--</td>
+                            <td>M90 - 6</td>
+                        </tr>
+                        <tr>
+                            <td>--</td>
+                            <td>--</td>
+                            <td>--</td>
+                            <td>M100 - 6</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <!-- Company Logo -->
+            <div class="footer-logo-section">
+                <div class="footer-logo">
+                    <img src="logo.svg" alt="SRK Fasteners Industry Logo" class="footer-logo-image">
+                </div>
+            </div>
+            
+            <!-- Navigation Links -->
+            <div class="footer-nav">
+                <div class="footer-column">
+                    <a href="index.html">Home</a>
+                    <a href="coating.html">Coating</a>
+                </div>
+                <div class="footer-column">
+                    <a href="quality.html">Quality</a>
+                    <a href="precision-cnc.html">Precision CNC Machine</a>
+                    <a href="work-with-us.html">Work with us</a>
+                </div>
+                <div class="footer-column">
+                    <a href="material-grades.html">Material grades</a>
+                    <a href="thread-pitch.html">Thread Pitch</a>
+                    <a href="contact.html">Contact us</a>
+                </div>
+            </div>
+            
+            <!-- Social Media Icons -->
+            <div class="footer-social">
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="social-icon"><i class="fas fa-envelope"></i></a>
+            </div>
+            
+            <!-- Separator Line -->
+            <div class="footer-separator"></div>
+            
+            <!-- Copyright -->
+            <div class="footer-copyright">
+                <p>Copyright © 2023 Press Bolt Middle East || All Rights Reserved. || Designed & Developed By <span class="delimp-logo">Delimp</span></p>
+            </div>
+        </div>
+        
+        <!-- Scroll to Top Button -->
+        <button class="scroll-to-top" onclick="scrollToTop()">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </footer>
+
+    <!-- Quick Quote Modal -->
+    <div id="quoteModal" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Quick quote</h2>
+                <button class="modal-close" onclick="closeQuoteModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <form id="quoteForm" class="quote-form">
+                <div class="form-group">
+                    <label for="fullName">Full Name :</label>
+                    <input type="text" id="fullName" name="fullName" required>
+                </div>
+                <div class="form-group">
+                    <label for="phoneNumber">Phone Number :</label>
+                    <input type="tel" id="phoneNumber" name="phoneNumber" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email :</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="location">Location :</label>
+                    <input type="text" id="location" name="location" required>
+                </div>
+                <div class="form-group">
+                    <label for="quoteRequest">Quote request :</label>
+                    <textarea id="quoteRequest" name="quoteRequest" rows="4" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="attachment">Attachment :</label>
+                    <input type="file" id="attachment" name="attachment">
+                </div>
+                <button type="submit" class="submit-btn">Send</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
