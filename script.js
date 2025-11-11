@@ -1,4 +1,4 @@
-// Press Bolt Middle East - Exact Homepage Replica JavaScript
+// SRK Industries - Exact Homepage Replica JavaScript
 
 // DOM Content Loaded Event
 document.addEventListener('DOMContentLoaded', function() {
